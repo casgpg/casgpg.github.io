@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 *{
     font-family: Open Sans,sans-serif;
 }
@@ -784,3 +785,17 @@ form .row{
     }
     
 }
+
+/* 2026 refresh: colours and fonts to match the new home page */
+*{font-family: Inter, 'Open Sans', sans-serif;}
+.top-info{background:#0f3a54;color:#dbe7ef;}
+.top-info img{filter:brightness(0) invert(1);opacity:.85;}
+.top hr{border-color:#e6ecf1;}
+nav ul li a,#s01,#l01{color:#1d2b36;font-weight:500;}
+nav ul li a:hover,#s01:hover,#l01:hover{color:#1a5072;}
+nav ul li:hover{background-color:#f1f6f9;}
+.heading,.team-name{font-family:'Plus Jakarta Sans', Inter, sans-serif;color:#12425f;}
+.footer{background:#0f3a54;color:#c6d8e4;border-top:0;}
+.mobile-footer{background-color:#0f3a54;}
+a{color:#1a5072;}
+
