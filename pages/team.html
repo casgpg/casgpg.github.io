@@ -7,6 +7,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
     <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .partners { display: flex; flex-wrap: wrap; gap: 24px; margin: 24px 0 8px; }
+        .partner-card { flex: 1 1 280px; background: #ffffff; border: 1px solid #e3e8ee; border-radius: 10px; padding: 24px; text-align: center; }
+        .partner-photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; margin: 0 auto 14px; display: flex; align-items: center; justify-content: center; background: #e9eef5; color: #1a5072; font-size: 34px; font-weight: bold; }
+        .partner-card .team-name { margin-bottom: 4px; }
+        .partner-quals { font-size: 14px; color: #555555; margin-bottom: 10px; min-height: 40px; }
+        .partner-lead { font-size: 15px; color: #1a5072; font-weight: 600; margin-bottom: 12px; }
+        .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 14px; }
+        .chip { font-size: 13px; background: #f1f5f9; color: #222222; border-radius: 14px; padding: 4px 10px; }
+        .partner-phone { font-size: 14px; margin: 0; }
+        .bank-audits { margin-top: 48px; }
+        .bank-audits .audit-intro { text-align: center; max-width: 760px; margin: 0 auto 24px; }
+        .audit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+        .audit-card { border: 1px solid #e3e8ee; border-left: 4px solid #1a5072; border-radius: 8px; padding: 16px 18px; background: #ffffff; }
+        .audit-card h3 { font-size: 17px; font-weight: bold; color: #222222; margin-bottom: 6px; }
+        .audit-card p { font-size: 14px; color: #444444; margin: 0; }
+    </style>
 </head>
 <body>
     <!--Top information bar-->
@@ -119,80 +136,64 @@
 <div class="team-page">
         <p class="heading" style="margin-bottom: 16px; text-align: center;">Our Team</p>
         <p class="team-about">Our team consists of highly skilled, qualified and committed professionals who specialise in their
-        respective fields. Our professionalism and expertise help us to serve our clients to their
-        satisfaction. The firm is led by three partners, supported by audit managers and administrative staff.</p>
-        <div class="row" style="margin: 0px;">
-            <div class="col-lg-2 col-sm-4">
-                <img src="../images/pankaj.png" style="width: 128px; height: 128px;" alt="CA Pankaj Gupta">
-            </div>
-            <div class="col-lg-4 col-sm-8" style="padding: 24px">
-                <p class="team-name">CA PANKAJ GUPTA</p>
-                <p class="degree">B.Com (H), FCA, DISA, FAFD &amp; GST Certified (ICAI), Certified Concurrent Auditor</p>
-            <ul style="list-style-type: none; padding-left: 0px;">
-                <li><img src="../images/phone.svg" alt=""> <span class="team-contact">+91-9999131756</span></li>
-            </ul>
-            </div>
+        respective fields. The firm is led by three partners, supported by audit managers and administrative staff, and serves
+        banks, companies, firms and individuals across India.</p>
+    <div class="partners">
+        <div class="partner-card">
+            <img class="partner-photo" src="../images/pankaj.png" alt="CA Pankaj Gupta">
+            <p class="team-name">CA PANKAJ GUPTA</p>
+            <p class="partner-quals">B.Com (H), FCA, DISA, FAFD &amp; GST Certified (ICAI), Certified Concurrent Auditor</p>
+            <p class="partner-lead">Bank &amp; financial institution audits</p>
+            <div class="chips"><span class="chip">Bank Audits</span><span class="chip">Concurrent &amp; Revenue Audits</span><span class="chip">Stock Audits</span><span class="chip">Corporate Audits</span><span class="chip">Income Tax</span><span class="chip">GST</span></div>
+            <p class="partner-phone"><img src="../images/phone.svg" alt=""> +91-9999131756</p>
         </div>
-        <p class="member-about">He is a Fellow Member of the Institute of Chartered Accountants of India (Membership No. 538383) and qualified in 2015.
-            He has extensive experience in corporate audits, bank audits, audits of financial institutions, Income Tax and Goods &amp; Services Tax (GST),
-            and has independently handled concurrent, statutory, revenue and stock audits of banks.</p>
-        <p class="member-about">His areas of expertise include:</p>
-        <ul class="member-about">
-            <li>Bank Audits &ndash; Statutory, Concurrent, Revenue and Stock Audits</li>
-            <li>Audits of Financial Institutions</li>
-            <li>Corporate Audits</li>
-            <li>Income Tax</li>
-            <li>Goods &amp; Services Tax (GST)</li>
-        </ul>
-        <br><hr><br>
+        <div class="partner-card">
+            <img class="partner-photo" src="../images/sunil.png" alt="CA Sunil Gupta">
+            <p class="team-name">CA SUNIL GUPTA</p>
+            <p class="partner-quals">B.Com, FCA, IND-AS Certified (ICAI)</p>
+            <p class="partner-lead">Corporate audits &amp; startup advisory</p>
+            <div class="chips"><span class="chip">Listed &amp; Unlisted Company Audits</span><span class="chip">Corporate Stock Audits</span><span class="chip">Income Tax &amp; GST</span><span class="chip">Financial Due Diligence</span><span class="chip">Startup India Advisory</span><span class="chip">Project Reports for Bank Finance</span></div>
+            <p class="partner-phone"><img src="../images/phone.svg" alt=""> +91-9968243623</p>
+        </div>
+        <div class="partner-card">
+            <div class="partner-photo">PA</div>
+            <p class="team-name">CA PRADEEP KUMAR AGRAWAL</p>
+            <p class="partner-quals">B.Com, FCA</p>
+            <p class="partner-lead">Statutory, tax &amp; internal audits</p>
+            <div class="chips"><span class="chip">Statutory Audits</span><span class="chip">Tax Audits</span><span class="chip">Internal Audits</span><span class="chip">Concurrent &amp; Revenue Audits of Banks</span><span class="chip">Income Tax, TDS &amp; GST</span><span class="chip">Financial Due Diligence</span></div>
+        </div>
+    </div>
 
-        <div class="row" style="margin: 0px;">
-            <div class="col-lg-2 col-sm-4">
-                <img src="../images/sunil.png" style="width: 128px; height: 128px;" alt="CA Sunil Gupta">
+    <div class="bank-audits">
+        <p class="heading" style="margin-bottom: 12px; text-align: center;">Bank Audit Experience</p>
+        <p class="audit-intro">We are empanelled with several nationalised banks and regularly carry out the following assignments for them.</p>
+        <div class="audit-grid">
+            <div class="audit-card">
+                <h3>Statutory Audits</h3>
+                <p>Year-end statutory audits of bank branches.</p>
             </div>
-            <div class="col-lg-4 col-sm-8" style="padding: 24px">
-                <p class="team-name">CA SUNIL GUPTA</p>
-                <p class="degree">B.Com, FCA, IND-AS Certified (ICAI)</p>
-            <ul style="list-style-type: none; padding-left: 0px;">
-                <li><img src="../images/phone.svg" alt=""> <span class="team-contact">+91-9968243623</span></li>
-            </ul>
+            <div class="audit-card">
+                <h3>Concurrent Audits</h3>
+                <p>Ongoing review of branch and office transactions, advances and regulatory compliance.</p>
             </div>
-        </div>
-        <p class="member-about">He is a Fellow Member of the Institute of Chartered Accountants of India (Membership No. 547815) and qualified in 2018.
-            He has professional experience in statutory audits, taxation, financial advisory and compliance services. He was previously associated with
-            Dilip Kapoor &amp; Associates, Chartered Accountants, and has developed strong expertise across corporate and startup advisory assignments.</p>
-        <p class="member-about">His core areas of expertise include:</p>
-        <ul class="member-about">
-            <li>Audits of Listed and Unlisted Companies</li>
-            <li>Corporate Stock Audits</li>
-            <li>Income Tax and GST Compliance &amp; Advisory</li>
-            <li>Financial Due Diligence</li>
-            <li>Startup India Registration &amp; Benefits Advisory</li>
-            <li>Preparation of Project Reports for Loan Appraisal and Bank Finance</li>
-        </ul>
-        <br><hr><br>
-
-        <div class="row" style="margin: 0px;">
-            <div class="col-lg-2 col-sm-4">
-                <div style="width: 128px; height: 128px; border-radius: 50%; background: #e9eef5; color: #222222; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: bold;">PA</div>
+            <div class="audit-card">
+                <h3>Revenue Audits</h3>
+                <p>Checking income leakage in interest, charges and commissions, and recovering short-levied amounts.</p>
             </div>
-            <div class="col-lg-4 col-sm-8" style="padding: 24px">
-                <p class="team-name">CA PRADEEP KUMAR AGRAWAL</p>
-                <p class="degree">B.Com, FCA</p>
+            <div class="audit-card">
+                <h3>Stock &amp; Receivable Audits</h3>
+                <p>Verification of stock and book debts of borrower accounts and review of drawing power.</p>
+            </div>
+            <div class="audit-card">
+                <h3>Credit Audits</h3>
+                <p>Review of sanctioned loan accounts for compliance with terms, documentation and end use of funds.</p>
+            </div>
+            <div class="audit-card">
+                <h3>Due Diligence of Corporate Borrowers</h3>
+                <p>Independent diligence on corporate borrowers covering governance, compliance and financial position.</p>
             </div>
         </div>
-        <p class="member-about">He is a Fellow Member of the Institute of Chartered Accountants of India (Membership No. 445811) and qualified in 2019.
-            He holds good experience in:</p>
-        <ul class="member-about">
-            <li>Statutory Audits of Listed and Unlisted Corporates &amp; Non-Corporates</li>
-            <li>Tax Audits of Unlisted Corporates &amp; Non-Corporates</li>
-            <li>Internal Audits of Corporates</li>
-            <li>Corporate Stock Audits</li>
-            <li>Concurrent Audits of Banks</li>
-            <li>Revenue Audits of Banks</li>
-            <li>Consultancy on Income Tax, TDS and Goods &amp; Services Tax (GST)</li>
-            <li>Financial Due Diligence</li>
-        </ul>
+    </div>
         <br><br><br>
 </div>
 <div class="mobile-footer">
