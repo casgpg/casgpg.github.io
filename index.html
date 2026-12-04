@@ -2,225 +2,357 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>S G P G Associates</title>
+    <title>S G P G &amp; Associates | Chartered Accountants</title>
+    <meta name="description" content="S G P G &amp; Associates, Chartered Accountants with offices in New Delhi, Zirakpur and Panchkula. Audit and assurance, bank audits, income tax, GST and corporate services.">
     <link rel="icon" href="./images/icon.ico" type="image/gif">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-4642CJSDJ3"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-4642CJSDJ3');
     </script>
+    <style>
+        *{box-sizing:border-box}
+        body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1d2b36;background:#fff;line-height:1.5}
+        a{color:#1a5072}a:hover{color:#0f3a54}
+        img{max-width:100%}
+        .wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+        .eyebrow{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#3d7a3a}
+        .h2{margin:0;font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:36px;line-height:1.2;font-weight:800;color:#12425f}
+        .grid{display:grid;gap:20px}
+        .card{background:#fff;border:1px solid #e3e9ee;border-radius:12px;padding:26px}
+        section.block{padding:80px 0}
+        /* top bar + header */
+        .topbar{background:#0f3a54;color:#dbe7ef;font-size:13px}
+        .topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px}
+        .topbar a{color:#dbe7ef;text-decoration:none}
+        header{background:#fff;border-bottom:1px solid #e6ecf1;position:sticky;top:0;z-index:50}
+        header .wrap{display:flex;gap:16px 32px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+        header .logo img{height:52px;width:auto;display:block}
+        .menu{display:flex;gap:4px 26px;align-items:center;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+        .menu > li{position:relative}
+        .menu a,.menu button{color:#1d2b36;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:8px 0;display:inline-flex;align-items:center;gap:4px}
+        .menu a:hover,.menu button:hover{color:#1a5072}
+        .sub{display:none;position:absolute;left:-16px;top:100%;background:#fff;border:1px solid #e3e9ee;border-radius:10px;box-shadow:0 12px 30px rgba(15,58,84,.12);padding:8px;min-width:270px;list-style:none;margin:0}
+        .sub a{display:block;padding:9px 12px;border-radius:6px;font-size:14px}
+        .sub a:hover{background:#f1f6f9}
+        .menu > li:hover .sub,.menu > li.open .sub{display:block}
+        .burger{display:none;width:44px;height:44px;border:1px solid #d5e0e7;border-radius:8px;background:#fff;cursor:pointer;align-items:center;justify-content:center;color:#12425f}
+        /* hero */
+        .hero{position:relative;background:#12425f;color:#fff;overflow:hidden}
+        .hero svg.bg{position:absolute;inset:0;width:100%;height:100%}
+        .hero .wrap{position:relative;padding-top:96px;padding-bottom:72px;min-height:520px}
+        .slide{display:none}.slide.active{display:block;animation:fade .6s ease}
+        @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+        .slide .kicker{margin:0 0 16px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#a9cde0;font-weight:600}
+        .slide h1,.slide h2{margin:0 0 18px;font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:52px;line-height:1.1;font-weight:800;max-width:680px}
+        .slide p.lead{margin:0 0 32px;font-size:19px;line-height:1.6;color:#dbe7ef;max-width:600px}
+        .btns{display:flex;flex-wrap:wrap;gap:12px}
+        .btn{display:inline-block;background:#fff;color:#12425f;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:8px;font-size:15px}
+        .btn:hover{background:#e9f2f7;color:#12425f}
+        .btn.ghost{background:transparent;color:#fff;border:1px solid #6f9bb5;padding:13px 24px}
+        .btn.ghost:hover{background:rgba(255,255,255,.08);color:#fff}
+        .controls{display:flex;align-items:center;gap:16px;margin-top:56px}
+        .arrow{width:44px;height:44px;border-radius:50%;border:1px solid #6f9bb5;background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+        .arrow:hover{background:rgba(255,255,255,.08)}
+        .dots{display:flex;gap:8px}
+        .dot{height:10px;width:10px;border-radius:5px;border:0;padding:0;cursor:pointer;background:#6f9bb5;transition:width .3s}
+        .dot.active{width:28px;background:#fff}
+        /* facts */
+        .facts{border-bottom:1px solid #e6ecf1}
+        .facts .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding-top:32px;padding-bottom:32px}
+        .facts b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:28px;font-weight:800;color:#12425f}
+        .facts span{font-size:14px;color:#4a5a66}
+        /* services */
+        .services{background:#f5f8fa}
+        .intro-row{display:flex;flex-wrap:wrap;gap:24px 64px;margin-bottom:40px;align-items:flex-end}
+        .intro-row > *{flex:1 1 420px}
+        .intro-row p{margin:0;font-size:16px;line-height:1.7;color:#4a5a66}
+        .services .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+        .icon{width:44px;height:44px;border-radius:10px;background:#e9f2f7;color:#1a5072;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+        .card h3{margin:0 0 8px;font-size:18px;font-weight:600;color:#1d2b36}
+        .card p{margin:0 0 14px;font-size:14px;line-height:1.6;color:#4a5a66}
+        .more{font-size:14px;font-weight:600;text-decoration:none}
+        /* bank audits */
+        .bank{background:#12425f;color:#fff}
+        .bank .eyebrow{color:#a9cde0}
+        .bank .h2{color:#fff;max-width:720px;margin-bottom:12px}
+        .bank .sub-lead{margin:0 0 40px;font-size:16px;line-height:1.7;color:#dbe7ef;max-width:720px}
+        .bank .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+        .audit{background:#1a5072;border:1px solid #2c6488;border-radius:12px;padding:24px}
+        .audit small{display:block;font-size:13px;font-weight:600;color:#a9cde0;margin-bottom:6px}
+        .audit h3{margin:0 0 8px;font-size:18px;font-weight:600}
+        .audit p{margin:0;font-size:14px;line-height:1.6;color:#dbe7ef}
+        /* team */
+        .head-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end;margin-bottom:36px}
+        .team .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+        .person{display:flex;gap:18px;align-items:center;padding:24px}
+        .person img,.person .initials{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+        .person .initials{background:#e9f2f7;color:#1a5072;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px}
+        .person b{display:block;font-size:17px;font-weight:600}
+        .person .q{display:block;margin:4px 0;font-size:13px;color:#4a5a66}
+        .person .f{display:block;font-size:14px;color:#1a5072;font-weight:600}
+        /* offices */
+        .offices{background:#f5f8fa}
+        .offices .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+        .office .label{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#3d7a3a}
+        .office .addr{margin:0 0 14px;font-size:15px;line-height:1.6;color:#1d2b36}
+        .office .meta{margin:0 0 10px;font-size:14px;color:#4a5a66}
+        /* footer */
+        footer{background:#0f3a54;color:#c6d8e4}
+        footer .top{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;padding-top:40px;padding-bottom:28px}
+        footer .name{margin:0 0 8px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:18px;color:#fff}
+        footer a{color:#c6d8e4}
+        footer .disc{flex:1 1 420px;margin:0;font-size:12px;line-height:1.6}
+        footer .copy{border-top:1px solid #275a78}
+        footer .copy p{margin:0;padding-top:16px;padding-bottom:16px;font-size:12px}
+        @media (max-width: 960px){
+            .burger{display:flex}
+            header nav{display:none;width:100%}
+            header nav.open{display:block}
+            header .wrap{flex-wrap:wrap}
+            .menu{flex-direction:column;align-items:stretch;gap:0;padding:8px 0}
+            .menu > li{border-top:1px solid #eef2f5}
+            .menu a,.menu button{width:100%;padding:12px 0;justify-content:space-between}
+            .sub{position:static;box-shadow:none;border:0;padding:0 0 8px 12px;min-width:0}
+            .menu > li:hover .sub{display:none}
+            .menu > li.open .sub{display:block}
+        }
+        @media (max-width: 640px){
+            .slide h1,.slide h2{font-size:36px}
+            .slide p.lead{font-size:17px}
+            .hero .wrap{padding-top:64px;padding-bottom:56px;min-height:560px}
+            .h2{font-size:28px}
+            section.block{padding:56px 0}
+            header .logo img{height:40px}
+        }
+    </style>
 </head>
 <body>
-    <!--Top information bar-->
-<div class="mobile-top-nav">
-    <a href="/" class="logo"><img src="./images/mobile-logo.png"></a> 
-    <div style="display: inline-block;">
-        <p style="text-align: center;margin-bottom: 0px;font-weight: bold; font-size: 16px;">S G P G & ASSOCIATES</p>
-        <p style="text-align: center;margin-bottom: 0px;font-size: 12px; color: #1a5072; font-weight: 600;">Our perfection is your success</p>
+
+<div class="topbar">
+    <div class="wrap">
+        <div style="display:flex;flex-wrap:wrap;gap:8px 24px;">
+            <a href="mailto:sgpgassociates@gmail.com">sgpgassociates@gmail.com</a>
+            <span>+91-9999131756, +91-9968243623</span>
+        </div>
+        <span>Delhi · Zirakpur · Panchkula</span>
     </div>
-        
-        <div class="menu-toggle-mobile"></div>
-            <nav>
-                <ul>
-                    <li><a class="navbtn" href="/">Home</a></li>
-                    <li><a class="navbtn" href="pages/team.html">Team</a></li>
-                    <li> 
-                    <button id="services" onclick="servicesF()">Services <img src="./images/arrow-down.svg" alt=""></button>
-                        <div class="dropdown-content-mobile" id="services-d">
-                        <a href="pages/services/audit-and-assurance.html">Audit and Assurance Services</a>
-                        <a href="pages/services/tax-advisory.html">Direct and Indirect Tax Advisory</a>
-                        <a href="pages/services/corporate.html">Corporate Services</a>
-                        <a href="pages/services/accountancy-and-allied.html">Accountancy and Allied services</a>
-                        <a href="pages/services/financial.html">Financial Services  </a>
-                        <a href="pages/services/outsourcing.html">Outsourcing Services </a>   
-                        <a href="pages/services/support-services.html">Support Services</a>
-                        </div>
-                    </li>
-                    <li>
-                            <button id="links" onclick="linksF()">Links<img src="./images/arrow-down.svg" alt=""></button>
-                        <div class="dropdown-content-mobile" id="links-d">
-                            <a href="pages/links/imp.html">Important Links</a>
-                            <a href="pages/links/income-tax.html">Income Tax Links</a>
-                            <a href="pages/links/ministry-of-corporate.html">Ministry of Corporate Affairs</a>
-                            <a href="pages/links/others.html">Others</a>
-                        </div></li>
-                <li><a class="navbtn" href="pages/acts.html">Acts</a></li>
-                <li><a class="navbtn" href="pages/rules.html">Rules</a></button></li>
-               <!--
-                   <li><a class="navbtn" href="pages/career.html">Career</a></li>
-                    <li> <a class="navbtn" href="pages/query.html">Query</a></li>
-                --> 
-                <li><a class="navbtn" href="pages/contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            <div class="clearfix"></div>
-    
 </div>
 
-<div class="top">
-    <div class="top-info">
-        <ul class="left">
-            <li style="margin-left: 0px;"><img src="./images/mail.svg" alt=""> <span style="height: 18px; width: 112px; margin-left: 6px;">sgpgassociates@gmail.com</span> </li>
-            <li><img src="./images/phone.svg" alt=""> <span style="height: 18px; width: 112px; margin-left: 6px;">+91-9999131756, +91-9968243623</span> </li>
-        </ul>
-        <ul class="right">
-            <li>Follow us:</li>
-            <li>
-            <ul>
-                <li><a href="https://twitter.com/PankajGupta1317" target="_blank"><img src="./images/twitter.svg" alt=""> </a> </li>
-                <li><a href="https://www.linkedin.com/company/53193524/admin/" target="_blank"><img src="./images/linkedin.svg" alt=""> </a> </li>
-                <li><a href="https://www.facebook.com/S-G-P-G-Associates-Chartered-Accountants-100850738314703" target="_blank"><img src="./images/fb.svg" alt=""> </a> </li>
-            </ul>
-            </li>
-        </ul>            
-    </div>
-    <hr>
-    <div class="top-nav">
-        <a href="/" class="logo"><img src="./images/logo.png" style="width: 320px; height: 68px; margin: 0px;"></a>  
-        <div class="menu-toggle"></div>
-            <nav>
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="pages/team.html">Team</a></li>
-                    <li> 
-                        <div class="dropdown">
-                        <a id="s01">Services</a>
-                        <div class="dropdown-content">
-                            <a href="pages/services/audit-and-assurance.html">Audit and Assurance Services</a>
-                            <a href="pages/services/tax-advisory.html">Direct and Indirect Tax Advisory</a>
-                            <a href="pages/services/corporate.html">Corporate Services</a>
-                            <a href="pages/services/accountancy-and-allied.html">Accountancy and Allied services</a>
-                            <a href="pages/services/financial.html">Financial Services  </a>
-                            <a href="pages/services/outsourcing.html">Outsourcing Services </a>   
-                            <a href="pages/services/support-services.html">Support Services</a>
-                        </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="dropdown">
-                            <a id="l01">Links</a>
-                        <div class="dropdown-content">
-                            <a href="pages/links/imp.html">Important Links</a>
-                            <a href="pages/links/income-tax.html">Income Tax Links</a>
-                            <a href="pages/links/ministry-of-corporate.html">Ministry of Corporate Affairs</a>
-                            <a href="pages/links/others.html">Others</a>
-                        </div>
-                        </div></li>
-                        <li><a href="pages/acts.html">Acts</a></li>
-                <li><a href="pages/rules.html">Rules</a></li>
-                <!--<li><a href="pages/career.html">Career</a></li>
-                <li><a href="pages/queries.html">Query</a></li>-->
-                <li><a href="pages/contact.html">Contact Us</a></li>
-
-                </ul>
-            </nav>
-           <div class="clearfix"></div>
-    </div>
-
-    
-</div>
-<!--intro -->
-<div class="intro">
-    <div class="intro-text">
-        <p class="intro-heading">Welcome to S&nbsp;G&nbsp;P&nbsp;G&nbsp;&&nbsp;Associates</p>
-        <p class="intro-content">We aim to provide best solutions in the field of Auditing & Assurance Services and to deliver quality solutions in Professionalism and time-bound manner.</p>
-    </div>
-
-</div>
-<!--main-body-->
-<div class="main-body">
-    <div class="row">
-        <div class="service col-lg-9">
-            <p class="heading">About us</p>
-            <p>M/s. S G P G & ASSOCIATES is a Professional CA Firm established by a team of young, enthusiastic, highly skilled and motivated professionals. Our offices are located at Zirakpur (Punjab), New Delhi and Panchkula (Haryana).
-                We provide a range of professional services to clients across PAN india basis. The firm is renowned for its ethical approach,
-                attention to detail and providing the client with an honest, objective and balanced opinion.</p>
-                <p>
-                    Working with us has many benefits for you, your business and your stakeholders. We are known for our creative, 
-                    yet professional approach, which is based on establishing a unique relationship with each of our clients.Over the past years, 
-                    the CA firm has gained in-depth and deeply experience in providing infinite services to a large number of corporate and non-corporate clients. 
-                    Our aim to provide the uninterrupted professional services  in a cost-effective and in the efficient manner. S G P G & Associates builds a long term and healthy relationship with their clientele.											
-                </p>
-            <br />
-            <p class="heading">  We render professional services in the following field: </p>
-            <div class="row">
-                <div class="col-md-6">
-                    <ul>
-                        <li>Statutory Audits</li>
-                          <li> Internal Audits</li>
-                          <li> Project Financing & statutory compliances</li>
-                          <li> Direct and Indirect Taxation </li>
-                          <li> Litigation matters</li>
-                          <li> ROC Compliances </li>
-                          <li> Accounting & Payroll</li>
-
-                          
+<header>
+    <div class="wrap">
+        <a href="/" class="logo"><img src="./images/logo.png" alt="S G P G &amp; Associates, Chartered Accountants"></a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu(this)">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+        <nav id="mainnav" aria-label="Main">
+            <ul class="menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="pages/team.html">Team</a></li>
+                <li>
+                    <button type="button" aria-expanded="false" onclick="toggleSub(this)">Services
+                        <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
+                    <ul class="sub">
+                        <li><a href="pages/services/audit-and-assurance.html">Audit and Assurance Services</a></li>
+                        <li><a href="pages/services/tax-advisory.html">Direct and Indirect Tax Advisory</a></li>
+                        <li><a href="pages/services/corporate.html">Corporate Services</a></li>
+                        <li><a href="pages/services/accountancy-and-allied.html">Accountancy and Allied Services</a></li>
+                        <li><a href="pages/services/financial.html">Financial Services</a></li>
+                        <li><a href="pages/services/outsourcing.html">Outsourcing Services</a></li>
+                        <li><a href="pages/services/support-services.html">Support Services</a></li>
                     </ul>
-                </div>
-                <div class="col-md-6">
-                  <ul>
-                      <li> Outsourcing Services </li>
-                      <li> Bank Audits </li>
-                      <li> Business Tax Planning and Financial Planning Services</li> 
-                      <li> Company Formation & Business Setup Services</li> 
-                      <li> New business set-up & system implementation</li> 
-                      <li> Management consulting & other allied services</li>      
-                  </ul>
-              </div>
-            </div>
-        </div>  
-          <div class="whats-new col-lg-3">
-              <div style="width: 100%; height: 32px;">
-                <p style="float: left; margin-bottom: 0px;"class="heading">What's New</p>
-                <p style="float: right;"> <a href="./pages/viewall.html" target="_blank" style="font-size: 14px;">View All</a> </p>
-              </div> 
-                <div class="holder" id="whatsnew">
-                    <ul id="ticker01">
-                        <!-- <li style="font-weight: 600; color: #222222;"> 12-01-2020</li>
-                        <li style="font-size: 14px;"><img src="./images/right-arrow.svg" alt=""><a href="" target="_blank">news1</a></li>
-                        <li style="font-size: 14px;"><img src="./images/right-arrow.svg" alt=""><a href="" target="_blank">news1</a></li>
-                        <li style="font-size: 14px;"><img src="./images/right-arrow.svg" alt=""><a href="" target="_blank">news1</a></li>
-                        <li style="font-size: 14px;"><img src="./images/right-arrow.svg" alt=""><a href="" target="_blank">news1</a></li>
-                        <hr> -->
-                    </ul> 
-
-                </div>
-            </div>
+                </li>
+                <li>
+                    <button type="button" aria-expanded="false" onclick="toggleSub(this)">Links
+                        <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"></path></svg></button>
+                    <ul class="sub">
+                        <li><a href="pages/links/imp.html">Important Links</a></li>
+                        <li><a href="pages/links/income-tax.html">Income Tax Links</a></li>
+                        <li><a href="pages/links/ministry-of-corporate.html">Ministry of Corporate Affairs</a></li>
+                        <li><a href="pages/links/others.html">Others</a></li>
+                    </ul>
+                </li>
+                <li><a href="pages/acts.html">Acts</a></li>
+                <li><a href="pages/rules.html">Rules</a></li>
+                <li><a href="pages/contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
     </div>
-</div>
-<div class="mobile-footer">
-    <p class="heading" style="color: #ffffff; margin-bottom: 8px;">Contact Us</p>
-    <p style="font-size: 14px; margin-bottom: 4px;"><img class="footer-icon" src="./images/mobile-footer/mail.svg" alt="" style="margin-right: 6px;">sgpgassociates@gmail.com</p>
-    <p style="font-size: 14px; margin-bottom: 4px;"><img class="footer-icon" src="./images/mobile-footer/phone.svg" alt="" style="margin-right: 6px;">+91-9999131756, +91-9968243623</p>
-    <p style="margin-top: 12px;">Follow us</p>
-    <ul style="list-style-type: none; justify-content: space-between; display: flex; padding: 0px 124px;">
-        <li><a href="https://www.linkedin.com/company/53193524/admin/" target="_blank"><img class="footer-icon" src="./images/mobile-footer/linkedin.svg" alt=""> </a> </li>
-        <li><a href="https://www.facebook.com/S-G-P-G-Associates-Chartered-Accountants-100850738314703" target="_blank"><img class="footer-icon" src="./images/mobile-footer/facebook.svg" alt=""> </a> </li>
-        <li><a href="https://twitter.com/PankajGupta1317" target="_blank"><img class="footer-icon" src="./images/mobile-footer/twitter.svg" alt=""> </a> </li>
-    </ul>
-    <p style="font-size: 10px;">Copyright © 2026, S G P G Associates | All Rights Reserved</p>
+</header>
 
+<section class="hero" id="home" aria-roledescription="carousel" aria-label="Highlights">
+    <svg class="bg" aria-hidden="true" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5">
+            <circle cx="1180" cy="120" r="260"></circle><circle cx="1180" cy="120" r="180"></circle><circle cx="1180" cy="120" r="100"></circle>
+            <path d="M760 520 L1440 160"></path><path d="M860 520 L1440 250"></path>
+        </g>
+        <g fill="#8bc34a" fill-opacity="0.14">
+            <rect x="1040" y="330" width="56" height="130" rx="4"></rect><rect x="1112" y="280" width="56" height="180" rx="4"></rect>
+            <rect x="1184" y="220" width="56" height="240" rx="4"></rect><rect x="1256" y="300" width="56" height="160" rx="4"></rect>
+        </g>
+    </svg>
+    <div class="wrap">
+        <div class="slide active">
+            <p class="kicker">Experienced team of Chartered Accountants</p>
+            <h1>Audit, tax and advisory you can rely on</h1>
+            <p class="lead">Statutory, internal and tax audits, GST and income tax compliance, and advisory for companies, firms and individuals.</p>
+            <div class="btns"><a class="btn" href="#services">Our services</a><a class="btn ghost" href="pages/contact.html">Contact us</a></div>
+        </div>
+        <div class="slide">
+            <p class="kicker">Bank audits</p>
+            <h2>Empanelled auditors for nationalised banks</h2>
+            <p class="lead">Statutory, concurrent, revenue, stock and receivable, and credit audits, and due diligence of corporate borrowers.</p>
+            <div class="btns"><a class="btn" href="#bank-audits">Bank audit experience</a><a class="btn ghost" href="pages/contact.html">Contact us</a></div>
+        </div>
+        <div class="slide">
+            <p class="kicker">Compliance</p>
+            <h2>Income tax, GST, TDS and ROC compliance</h2>
+            <p class="lead">Timely filings and practical advice for businesses and startups, from registration to annual compliance.</p>
+            <div class="btns"><a class="btn" href="pages/contact.html">Talk to us</a><a class="btn ghost" href="pages/services/tax-advisory.html">Tax advisory</a></div>
+        </div>
+        <div class="controls">
+            <button class="arrow" type="button" aria-label="Previous slide" onclick="go(cur-1,true)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg></button>
+            <div class="dots">
+                <button class="dot active" type="button" aria-label="Go to slide 1" onclick="go(0,true)"></button>
+                <button class="dot" type="button" aria-label="Go to slide 2" onclick="go(1,true)"></button>
+                <button class="dot" type="button" aria-label="Go to slide 3" onclick="go(2,true)"></button>
+            </div>
+            <button class="arrow" type="button" aria-label="Next slide" onclick="go(cur+1,true)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>
+        </div>
+    </div>
+</section>
 
-</div>       
-<div class="footer">
-    <p>Copyright © 2026, S G P G Associates | All Rights Reserved</p>
-</div>
+<section class="facts">
+    <div class="wrap grid">
+        <div><b>Experienced Team</b><span>of Chartered Accountants</span></div>
+        <div><b>3 Offices</b><span>New Delhi, Zirakpur and Panchkula</span></div>
+        <div><b>3 Partners</b><span>Fellow members of ICAI</span></div>
+        <div><b>Empanelled</b><span>Auditors with nationalised banks</span></div>
+    </div>
+</section>
 
-</body>  
-<!-- 
-<script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script> -->
-<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.4.1/jquery.min.js"></script>
-<script type="text/javascript" src="news.js"></script>
-<script type="text/javascript" src="./js/index.js"></script>
+<section class="block services" id="services">
+    <div class="wrap">
+        <div class="intro-row">
+            <div>
+                <p class="eyebrow">What we do</p>
+                <h2 class="h2">Professional services for businesses, banks and individuals</h2>
+            </div>
+            <p>S G P G &amp; Associates is a firm of Chartered Accountants with offices in Zirakpur (Punjab), New Delhi and Panchkula (Haryana), serving clients across India with an ethical, detail-oriented and objective approach.</p>
+        </div>
+        <div class="grid">
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Audit and Assurance</h3><p>Statutory, internal, tax and stock audits of companies, firms and other entities.</p><a class="more" href="pages/services/audit-and-assurance.html">Learn more →</a></div>
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Direct and Indirect Tax</h3><p>Income tax planning, returns and assessments; GST registration, returns and advisory.</p><a class="more" href="pages/services/tax-advisory.html">Learn more →</a></div>
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Corporate Services</h3><p>Company incorporation, ROC compliances, annual returns and charge filings.</p><a class="more" href="pages/services/corporate.html">Learn more →</a></div>
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Accountancy and Allied</h3><p>Bookkeeping for startups and companies, from recording transactions to finalisation of accounts.</p><a class="more" href="pages/services/accountancy-and-allied.html">Learn more →</a></div>
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Financial Services</h3><p>Project reports for loan appraisal, financial due diligence and reviews.</p><a class="more" href="pages/services/financial.html">Learn more →</a></div>
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Outsourcing Services</h3><p>Accounting, payroll and compliance support handled by our team.</p><a class="more" href="pages/services/outsourcing.html">Learn more →</a></div>
+            <div class="card"><div class="icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"></path><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"></path></svg></div>
+                <h3>Support Services</h3><p>Startup India registration and benefits advisory, and other support for growing businesses.</p><a class="more" href="pages/services/support-services.html">Learn more →</a></div>
+        </div>
+    </div>
+</section>
+
+<section class="block bank" id="bank-audits">
+    <div class="wrap">
+        <p class="eyebrow">Bank audit experience</p>
+        <h2 class="h2">Assignments we carry out for nationalised banks</h2>
+        <p class="sub-lead">We are empanelled with several nationalised banks and regularly handle the following audits and reviews.</p>
+        <div class="grid">
+            <div class="audit"><small>01</small><h3>Statutory Audits</h3><p>Year-end statutory audits of bank branches.</p></div>
+            <div class="audit"><small>02</small><h3>Concurrent Audits</h3><p>Ongoing review of branch and office transactions, advances and compliance.</p></div>
+            <div class="audit"><small>03</small><h3>Revenue Audits</h3><p>Checking income leakage in interest, charges and commissions.</p></div>
+            <div class="audit"><small>04</small><h3>Stock &amp; Receivable Audits</h3><p>Verification of stock and book debts of borrowers and review of drawing power.</p></div>
+            <div class="audit"><small>05</small><h3>Credit Audits</h3><p>Review of sanctioned loans for compliance with terms, documentation and end use.</p></div>
+            <div class="audit"><small>06</small><h3>Due Diligence of Corporate Borrowers</h3><p>Independent diligence covering governance, compliance and financial position.</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="block team" id="team">
+    <div class="wrap">
+        <div class="head-row">
+            <div><p class="eyebrow">Our team</p><h2 class="h2">Partners</h2></div>
+            <a class="more" style="font-size:15px" href="pages/team.html">Meet the full team →</a>
+        </div>
+        <div class="grid">
+            <div class="card person"><img src="./images/pankaj.png" alt="CA Pankaj Gupta"><div><b>CA Pankaj Gupta</b><span class="q">B.Com (H), FCA, DISA</span><span class="f">Bank &amp; financial institution audits</span></div></div>
+            <div class="card person"><img src="./images/sunil.png" alt="CA Sunil Gupta"><div><b>CA Sunil Gupta</b><span class="q">B.Com, FCA, IND-AS Certified</span><span class="f">Corporate audits &amp; startup advisory</span></div></div>
+            <div class="card person"><div class="initials" aria-hidden="true">PA</div><div><b>CA Pradeep Kumar Agrawal</b><span class="q">B.Com, FCA</span><span class="f">Statutory, tax &amp; internal audits</span></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="block offices" id="contact">
+    <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2 class="h2" style="margin-bottom:36px">Our offices</h2>
+        <div class="grid">
+            <div class="card office"><p class="label">Head Office</p><p class="addr">#204, Ms Enclave, Dhakoli,<br>Zirakpur, Punjab 160104</p><p class="meta">+91-9999131756 · sgpgassociates@gmail.com</p><a class="more" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/30.6563416,76.8496469/Gupta+%26+Associates+-+Tax+Consultants,+%23204,+N.A.C,+Ms+Enclave,+Dhakoli,+Zirakpur,+Punjab+160104/@30.6562189,76.8474566,17z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x390f95b163e382d3:0x4df8c46f786ce146!2m2!1d76.8496264!2d30.6560963">Get directions →</a></div>
+            <div class="card office"><p class="label">Branch Office</p><p class="addr">B-2/38, First Floor, Sector-15,<br>Rohini, Delhi 110089</p><p class="meta">+91-9999131756, +91-9968243623</p><a class="more" target="_blank" rel="noopener" href="https://www.google.com/maps/dir//S+G+P+G+%26+ASSOCIATES,+CHARTERED+ACCOUNTANTS,+B-2%2F38,+Sector+15,+Pocket+2,+Sector+15B,+Rohini,+New+Delhi,+Delhi+110089/@28.7312916,77.1299591,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x390d01f6cbe60537:0xf74ef62d907ce416!2m2!1d77.1321478!2d28.7312916">Get directions →</a></div>
+            <div class="card office"><p class="label">Panchkula Office</p><p class="addr">House No. 787, Ground Floor, Sector-7,<br>Panchkula, Haryana 134109</p><p class="meta">+91-9999131756 · sgpgassociates@gmail.com</p><a class="more" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=House+No+787,+Sector+7,+Panchkula,+Haryana+134109">Get directions →</a></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="wrap top">
+        <div style="flex:1 1 360px">
+            <p class="name">S G P G &amp; Associates</p>
+            <p style="margin:0;font-size:13px;line-height:1.6">Chartered Accountants</p>
+        </div>
+        <p class="disc">Disclaimer: As per the rules of the Institute of Chartered Accountants of India, this website is for information only and is not intended to solicit work or advertise. By browsing it you confirm you are seeking information about the firm of your own accord.</p>
+    </div>
+    <div class="copy"><div class="wrap"><p>Copyright © 2026, S G P G &amp; Associates | All Rights Reserved</p></div></div>
+</footer>
+
 <script>
- 
+    var slides = document.querySelectorAll('.slide');
+    var dots = document.querySelectorAll('.dot');
+    var cur = 0, timer = null;
+    function go(n, manual) {
+        cur = (n + slides.length) % slides.length;
+        for (var i = 0; i < slides.length; i++) {
+            slides[i].classList.toggle('active', i === cur);
+            dots[i].classList.toggle('active', i === cur);
+        }
+        if (manual) restart();
+    }
+    function restart() {
+        clearInterval(timer);
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            timer = setInterval(function () { go(cur + 1); }, 6000);
+        }
+    }
+    restart();
+    function toggleMenu(btn) {
+        var nav = document.getElementById('mainnav');
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function toggleSub(btn) {
+        var li = btn.parentNode;
+        var open = li.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    document.addEventListener('click', function (e) {
+        var items = document.querySelectorAll('.menu > li.open');
+        for (var i = 0; i < items.length; i++) {
+            if (!items[i].contains(e.target)) { items[i].classList.remove('open'); items[i].querySelector('button').setAttribute('aria-expanded', 'false'); }
+        }
+    });
 </script>
+</body>
 </html>
-
